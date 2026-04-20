@@ -4,9 +4,9 @@ kind: ClusterConfig
 
 metadata:
   name: expense
-  region: eu-north-1
+  region: us-east-1
 
-nodeGroups:
+managedNodeGroups:
   - name: expense
     instanceType: m5.xlarge
     desiredCapacity: 3
