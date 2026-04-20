@@ -1,0 +1,13 @@
+#creation of control plane with  3 nodes connected to it#
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: expense
+  region: eu-north-1
+
+nodeGroups:
+  - name: expense
+    instanceType: m5.xlarge
+    desiredCapacity: 3
+    spot: true
